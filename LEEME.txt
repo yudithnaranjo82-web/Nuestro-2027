@@ -1,25 +1,16 @@
-REDISEÑO ÁLBUM NAVEGABLE — NUESTRO 2027
+REDISEÑO SCRAPBOOK — NUESTRO 2027
 
-Este paquete reemplaza la interfaz pública para que se comporte como un álbum físico: portada, índice, galería y música son secciones independientes. Se navega con botones, no bajando por una página larga. Al cambiar de sección y al abrir un capítulo aparece una animación de giro de página. En móvil también se conserva el gesto de deslizar entre capítulos.
+Archivos que debes subir/reemplazar en tu repositorio GitHub:
+- index.html
+- mes.html
+- css/scrapbook.css (archivo nuevo dentro de css/)
+- js/app.js
+- js/month.js
 
-ARCHIVOS QUE DEBES SUBIR A GITHUB (SUSTITUYENDO LOS EXISTENTES):
-1. index.html                       -> raíz del repositorio
-2. mes.html                         -> raíz del repositorio
-3. css/scrapbook.css                -> carpeta css
-4. js/app.js                        -> carpeta js
-5. js/month.js                      -> carpeta js
+IMPORTANTE:
+- NO reemplaces js/config.js: conserva tu URL y Publishable key actuales.
+- NO reemplaces js/storage.js, js/admin.js, admin.html, admin.css ni supabase-schema.sql.
+- Las fotografías de portada, galería y recuerdos se cargan únicamente desde las fotos reales que subas al panel privado. Si todavía no hay fotos, se muestra un espacio reservado; no se inventan imágenes.
+- El índice abre los meses y cada capítulo tiene navegación anterior/siguiente. En móvil también puedes deslizar horizontalmente para cambiar de mes.
 
-NO CAMBIES: js/config.js, js/storage.js, js/admin.js, admin.html, admin.css ni supabase-schema.sql. No hay que tocar Supabase ni volver a ejecutar SQL.
-
-FOTOGRAFÍAS:
-- La portada muestra la fotografía más reciente que ya tenga imagen en los recuerdos guardados. Si todavía no hay fotos, deja un marco vacío; no se inventa ninguna imagen.
-- Las fotos de la galería y de cada capítulo proceden de las entradas reales guardadas desde admin.html.
-- Para que una foto aparezca en el capítulo correcto, guarda la entrada con la fecha de ese mes.
-- El diseño de referencia se usa como inspiración visual, no se utiliza la foto de pareja que aparece en la ilustración como si fuera un recuerdo real.
-
-PRUEBA:
-1. Abre GitHub Pages y recarga.
-2. En portada, pulsa «Abrir nuestro libro».
-3. En el índice, abre un mes. Usa las flechas para avanzar y retroceder; en móvil también puedes deslizar horizontalmente.
-4. Prueba Galería y Música desde las pestañas superiores.
-5. Comprueba también admin.html: su código y configuración no se modifican.
+Después de subir los archivos, abre GitHub Pages y recarga. Haz primero una prueba con un mes que tenga recuerdos y otro que esté vacío.
