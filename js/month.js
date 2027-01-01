@@ -21,12 +21,13 @@ function animateTurn(direction){
  const leaf=document.createElement("div");leaf.className=`page-turn-leaf ${direction==="next"?"turn-right-to-left":"turn-left-to-right"}`;
  const front=document.createElement("div");front.className="leaf-face leaf-front";
  const back=document.createElement("div");back.className="leaf-face leaf-back";
+ const phoneBook=window.matchMedia("(max-width: 720px)").matches;
  if(direction==="next"){
-  front.innerHTML=rightPage(month,oldItems);back.innerHTML=leftPage(target,newItems);
+  front.innerHTML=rightPage(month,oldItems);back.innerHTML=phoneBook?rightPage(target,newItems):leftPage(target,newItems);
   const underRight=document.createElement("section");underRight.className="chapter-page chapter-right under-next-page";underRight.innerHTML=rightPage(target,newItems);book.appendChild(underRight);
  }else{
-  front.innerHTML=leftPage(month,oldItems);back.innerHTML=rightPage(target,newItems);
-  const underLeft=document.createElement("section");underLeft.className="chapter-page chapter-left under-prev-page";underLeft.innerHTML=leftPage(target,newItems);book.appendChild(underLeft);
+  front.innerHTML=phoneBook?rightPage(month,oldItems):leftPage(month,oldItems);back.innerHTML=rightPage(target,newItems);
+  const underLeft=document.createElement("section");underLeft.className=phoneBook?"chapter-page chapter-right under-prev-page":"chapter-page chapter-left under-prev-page";underLeft.innerHTML=phoneBook?rightPage(target,newItems):leftPage(target,newItems);book.appendChild(underLeft);
  }
  leaf.append(front,back);book.appendChild(leaf);
  requestAnimationFrame(()=>leaf.classList.add("is-turning"));
