@@ -1,29 +1,25 @@
-NUESTRO 2027 — DISEÑO BASADO EN EL GIF DE REFERENCIA
+REDISEÑO ÁLBUM NAVEGABLE — NUESTRO 2027
 
-Esta actualización cambia la portada y el índice para acercarlos al álbum del GIF:
-- Portada con la imagen de referencia como arte de cubierta y un espacio superpuesto para la foto real cargada desde Supabase.
-- Índice de dos páginas en ordenador: seis meses en cada página.
-- En móvil: una página ancha con los doce meses en una cuadrícula 3 x 4.
-- Galería y música mantienen la composición de doble página en ordenador y una página amplia en móvil.
-- Transición de hoja individual para navegar entre secciones. En las páginas mensuales se mantiene el giro individual de la hoja.
-- Se conservan las consultas a Supabase y el funcionamiento del panel privado.
+Este paquete reemplaza la interfaz pública para que se comporte como un álbum físico: portada, índice, galería y música son secciones independientes. Se navega con botones, no bajando por una página larga. Al cambiar de sección y al abrir un capítulo aparece una animación de giro de página. En móvil también se conserva el gesto de deslizar entre capítulos.
 
-ARCHIVOS QUE DEBES ACTUALIZAR:
-1. index.html (raíz del repositorio)
-2. mes.html (raíz del repositorio)
-3. css/scrapbook.css (reemplazar)
-4. js/app.js (reemplazar)
-5. js/month.js (reemplazar)
-6. assets/cover-reference.webp (añadir a la carpeta assets)
+ARCHIVOS QUE DEBES SUBIR A GITHUB (SUSTITUYENDO LOS EXISTENTES):
+1. index.html                       -> raíz del repositorio
+2. mes.html                         -> raíz del repositorio
+3. css/scrapbook.css                -> carpeta css
+4. js/app.js                        -> carpeta js
+5. js/month.js                      -> carpeta js
 
-NO reemplaces ni borres:
-- js/config.js
-- js/storage.js
-- js/admin.js
-- admin.html
-- css/admin.css
-- supabase-schema.sql
+NO CAMBIES: js/config.js, js/storage.js, js/admin.js, admin.html, admin.css ni supabase-schema.sql. No hay que tocar Supabase ni volver a ejecutar SQL.
 
-La imagen de referencia se usa como diseño de portada. El espacio de la fotografía queda cubierto por la foto real más reciente guardada en el panel; si aún no hay fotos, se muestra un marcador vacío. No se usa la pareja dibujada en la referencia como recuerdo real.
+FOTOGRAFÍAS:
+- La portada muestra la fotografía más reciente que ya tenga imagen en los recuerdos guardados. Si todavía no hay fotos, deja un marco vacío; no se inventa ninguna imagen.
+- Las fotos de la galería y de cada capítulo proceden de las entradas reales guardadas desde admin.html.
+- Para que una foto aparezca en el capítulo correcto, guarda la entrada con la fecha de ese mes.
+- El diseño de referencia se usa como inspiración visual, no se utiliza la foto de pareja que aparece en la ilustración como si fuera un recuerdo real.
 
-Antes de instalar, conserva una copia de los archivos actuales. La sintaxis de JavaScript fue comprobada; la apariencia final todavía debe revisarse en GitHub Pages en el teléfono y ordenador.
+PRUEBA:
+1. Abre GitHub Pages y recarga.
+2. En portada, pulsa «Abrir nuestro libro».
+3. En el índice, abre un mes. Usa las flechas para avanzar y retroceder; en móvil también puedes deslizar horizontalmente.
+4. Prueba Galería y Música desde las pestañas superiores.
+5. Comprueba también admin.html: su código y configuración no se modifican.
