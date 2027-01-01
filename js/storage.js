@@ -1,6 +1,8 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { SUPABASE_URL, SUPABASE_ANON_KEY, STORAGE_BUCKET, isSupabaseConfigured } from "./config.js";
 
+export { STORAGE_BUCKET };
+
 export const configured = isSupabaseConfigured();
 export const supabase = configured ? createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
   auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true }
