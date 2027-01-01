@@ -1,0 +1,26 @@
+NUESTRO 2027 — ACTUALIZACIÓN VISUAL VINO Y SCRAPBOOK
+
+Este paquete actualiza únicamente estos cinco archivos:
+- index.html (raíz)
+- mes.html (raíz)
+- css/scrapbook.css
+- js/app.js
+- js/month.js
+
+CAMBIOS
+- Barra superior rojo vino con texto crema de alto contraste.
+- Fondo con capas de textura cálida.
+- Papel envejecido con grano, bordes, sombras y profundidad.
+- Polaroids, tarjetas y páginas con acabado de papel.
+- Transiciones 3D de apertura/cambio de sección y animación al cambiar de capítulo.
+- Deslizamiento táctil entre capítulos en móvil.
+
+INSTALACIÓN
+Reemplaza los cinco archivos en sus ubicaciones exactas del repositorio GitHub.
+NO reemplaces: js/config.js, js/storage.js, js/admin.js, admin.html, css/admin.css ni supabase-schema.sql.
+
+FOTOGRAFÍAS
+La portada utiliza el recuerdo con imagen más reciente que ya esté guardado. Las páginas mensuales muestran las fotos que tengan fecha de ese mes. Las imágenes deben ser reales y subidas por el usuario desde el panel privado; este paquete no inventa fotos ni recuerdos.
+
+NOTA
+La animación simula el giro de una hoja con perspectiva 3D, sombras y cambios de luz mediante CSS. El resultado depende del navegador y de la preferencia de movimiento del dispositivo.
