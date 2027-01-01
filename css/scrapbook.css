@@ -46,3 +46,143 @@ body.album-mode{min-height:100svh;height:100svh;overflow:hidden;background:radia
 @media(max-width:650px){body.album-mode{height:100svh}.album-toolbar{height:auto;min-height:58px;flex-basis:auto;padding:7px 9px;gap:5px}.toolbar-brand{font-size:17px}.album-toolbar nav{gap:3px}.section-tab{padding:6px 8px;font-size:10px}.toolbar-admin{font-size:10px}.album-stage{padding:7px 6px}.album-screen{max-height:100%}.album-cover-card{height:auto;width:min(94vw,560px);aspect-ratio:.79}.cover-copy{padding:8% 12% 18px 15%}.cover-copy h1{font-size:clamp(45px,11vw,67px)}.cover-polaroid{width:66%;height:clamp(145px,29vh,240px)}.cover-caption{font-size:22px}.open-book-button{font-size:13px;padding:9px 14px}.book-spread{height:auto;max-height:100%;grid-template-columns:1fr 1fr}.book-page{padding:13px 10px;min-height:min(72svh,580px)}.book-page h2{font-size:clamp(22px,6vw,32px);margin:6px 0 12px}.book-page p:not(.page-kicker):not(.hand-note):not(.index-footnote){font-size:11px;line-height:1.5}.page-kicker{font-size:8px;letter-spacing:1px}.month-grid{gap:5px;margin:9px 0}.month-card{min-height:62px;padding:3px}.month-card strong{font-size:16px}.month-card small{font-size:7px}.month-ornament{font-size:12px}.index-extras{gap:4px}.index-extras button,.index-extras a{font-size:9px;padding:6px 7px}.index-footnote{font-size:14px}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.gallery-item{font-size:13px;padding:5px 5px 9px}.screen-back,.screen-controls button{font-size:9px;padding:6px 9px}.album-footer{font-size:8px;padding:0 8px;letter-spacing:.4px}.cover-overline{font-size:8px;letter-spacing:1px}.cover-date{font-size:8px}.cover-rose.rose-one{font-size:29px}.cover-rose.rose-two{font-size:25px}.chapter-book{transform-origin:center center}.chapter-page{min-height:unset}.chapter-left,.chapter-right{padding:15px 12px}.memory-polaroid img{max-width:100%}}
 @media(max-height:650px) and (min-width:651px){.album-cover-card{height:96%}.cover-copy{padding-top:18px}.cover-polaroid{height:34vh}.book-page{padding:14px}.month-card{min-height:56px}.album-toolbar{height:48px;flex-basis:48px}}
 @media(prefers-reduced-motion:reduce){.album-screen.active,.chapter-book{animation:none!important;transition:none!important}}
+
+
+/* ===== Acabado vintage profundo: vino, tela, cuero y papel ===== */
+:root{
+  --wine:#681f2b;--wine-deep:#43131d;--wine-light:#8c3945;
+  --parchment:#e9cba5;--parchment-light:#f4dfc1;
+}
+body.album-mode,body.scrapbook-inner{
+  background-color:#8d6b56;
+  background-image:
+    radial-gradient(ellipse at 18% 12%,rgba(255,232,196,.24),transparent 36%),
+    radial-gradient(ellipse at 82% 78%,rgba(64,31,24,.25),transparent 42%),
+    repeating-linear-gradient(118deg,rgba(255,255,255,.025) 0 1px,transparent 1px 4px),
+    repeating-linear-gradient(8deg,rgba(58,34,25,.035) 0 1px,transparent 1px 5px);
+}
+.album-toolbar,.scrapbook-inner .book-header{
+  position:relative;isolation:isolate;
+  background:
+    linear-gradient(105deg,rgba(42,9,17,.35),transparent 28%,rgba(255,210,190,.07) 52%,rgba(35,7,14,.28)),
+    repeating-linear-gradient(2deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px),
+    linear-gradient(180deg,#7b2937 0%,#641c2a 52%,#4b1420 100%);
+  color:#f8e8d4;border-bottom:1px solid #b77c70;
+  box-shadow:0 5px 18px rgba(39,12,14,.4),inset 0 -3px 0 rgba(32,7,12,.25),inset 0 1px rgba(255,230,210,.18);
+}
+.album-toolbar:after,.scrapbook-inner .book-header:after{
+  content:"";position:absolute;z-index:-1;left:0;right:0;bottom:-5px;height:5px;
+  background:linear-gradient(180deg,#d6aa8b,#8b5548 45%,#3d1c1c);
+  clip-path:polygon(0 0,100% 0,99.4% 42%,98.7% 18%,97.5% 55%,96% 20%,94% 52%,92% 16%,90% 48%,88% 20%,86% 56%,84% 18%,82% 50%,80% 18%,78% 54%,76% 20%,74% 50%,72% 15%,70% 55%,68% 20%,66% 52%,64% 16%,62% 48%,60% 20%,58% 55%,56% 18%,54% 48%,52% 15%,50% 55%,48% 18%,46% 50%,44% 18%,42% 52%,40% 18%,38% 50%,36% 15%,34% 55%,32% 18%,30% 48%,28% 20%,26% 55%,24% 16%,22% 50%,20% 18%,18% 52%,16% 18%,14% 52%,12% 16%,10% 50%,8% 18%,6% 55%,4% 18%,2% 50%,0 20%);
+}
+.toolbar-brand,.toolbar-admin,.section-tab{color:#fff0dc!important}
+.toolbar-brand span{color:#f3b9a9}
+.section-tab{border-color:#c58c7e;background:rgba(45,9,17,.16);text-shadow:0 1px 1px #321018}
+.section-tab.active,.section-tab:hover{background:#a64e59;border-color:#f0c5b4;box-shadow:inset 0 1px rgba(255,255,255,.22),0 2px 5px #300d16}
+.toolbar-admin{border:1px solid #d3a397;border-radius:22px;padding:7px 13px;background:rgba(42,9,17,.22)}
+.album-footer,.book-footer{
+  background:linear-gradient(180deg,#4d1721,#321019);color:#f5dfc9;
+  border-top:1px solid #9d5e5a;box-shadow:0 -3px 12px #3b1a1640;
+}
+.album-cover-card,.book-page,.chapter-page,.wrapped-page,.book-spread,.chapter-book,.wrapped-book-spread{
+  isolation:isolate;
+}
+.album-cover-card{
+  background:
+    radial-gradient(ellipse at 22% 18%,rgba(255,247,222,.45),transparent 35%),
+    repeating-linear-gradient(0deg,rgba(98,60,38,.035) 0 1px,transparent 1px 4px),
+    repeating-linear-gradient(92deg,rgba(255,255,255,.10) 0 1px,transparent 1px 6px),
+    linear-gradient(135deg,#f1d5b2,#d8b18b 55%,#edcfaa);
+  box-shadow:0 28px 55px #321b16a0,0 8px 15px #321b1655,inset 0 0 0 2px #f8e7ca,inset 10px 0 18px #85583c66,inset 0 0 35px #8b593a35;
+}
+.album-cover-card:before,.book-page:before,.book-page:after,.chapter-page:before,.wrapped-page:before{
+  background-image:
+    radial-gradient(rgba(95,57,37,.11) .65px,transparent .8px),
+    repeating-linear-gradient(0deg,transparent 0 8px,rgba(110,73,47,.025) 9px 10px);
+  background-size:5px 5px,100% 11px;
+}
+.book-spread,.chapter-book,.wrapped-book-spread{
+  background:
+    linear-gradient(90deg,#5b3828,#c49b73 4%,#7e573c 49%,#d4b18c 50%,#68452f 96%,#41271f),
+    repeating-linear-gradient(0deg,#a77b55 0 2px,#d1ad85 3px 5px);
+  padding:12px;
+  box-shadow:0 24px 45px #3d211c77,0 4px 9px #3d211c55,inset 0 1px 2px #f8e3c4aa,inset 0 -4px 8px #42271d77;
+}
+.book-page,.chapter-page,.wrapped-page{
+  background:
+    radial-gradient(ellipse at 12% 8%,rgba(255,255,255,.52),transparent 34%),
+    radial-gradient(ellipse at 90% 90%,rgba(139,91,54,.12),transparent 40%),
+    repeating-linear-gradient(0deg,rgba(100,66,43,.035) 0 1px,transparent 1px 5px),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.10) 0 1px,transparent 1px 7px),
+    linear-gradient(105deg,#dfbd96,#f0d9b8 18%,#f4e3c9 55%,#e5c5a0);
+  border-color:#bd9673;
+  box-shadow:inset 0 0 28px #79503524,inset 0 1px 0 #fff5df99,inset 0 -5px 12px #a4775030;
+}
+.book-page:first-child,.chapter-left{
+  box-shadow:inset -14px 0 18px -17px #4a2c20aa,inset 0 0 26px #79503524;
+}
+.book-page:last-child,.chapter-right{
+  box-shadow:inset 14px 0 18px -17px #4a2c20aa,inset 0 0 26px #79503524;
+}
+.book-spread:after{
+  width:22px;background:linear-gradient(90deg,#59392366,#f6dfbdcc 35%,#79503966 52%,#f5e0c3aa 72%,#55372355);
+  filter:blur(.2px);
+}
+.month-card,.gallery-item,.memory-polaroid{
+  background:
+    repeating-linear-gradient(0deg,rgba(105,72,48,.035) 0 1px,transparent 1px 4px),
+    linear-gradient(145deg,#fff0d9,#e9d0ae);
+  border-color:#c7a17e;
+  box-shadow:0 5px 8px #4b2c1d35,0 1px 2px #fff4dd inset;
+}
+.cover-polaroid,.gallery-item,.memory-polaroid{
+  box-shadow:0 8px 15px #39251e55,0 1px 2px #fff8e9 inset;
+}
+.cover-tape{background:repeating-linear-gradient(90deg,#c39b73a8 0 4px,#d7b58d99 4px 8px);box-shadow:0 1px 3px #49301f35}
+.chapter-book{perspective:2200px;transform-style:preserve-3d}
+.chapter-page{backface-visibility:hidden;transform-style:preserve-3d}
+.chapter-right{transform-origin:left center}
+.chapter-left{transform-origin:right center}
+.chapter-navigation{border-color:#b58b6b}
+.page-turn{transition:transform .25s ease,box-shadow .25s ease}
+.page-turn:hover{transform:translateY(-2px) scale(1.025);box-shadow:0 5px 9px #321a1855}
+.album-screen.active.flip-enter .book-spread,
+.album-screen.active.flip-enter .album-cover-card{
+  animation:realPageTurnIn 1.05s cubic-bezier(.22,.72,.16,1) both;
+  transform-origin:left center;backface-visibility:hidden;transform-style:preserve-3d;
+}
+.album-screen.leaving .book-spread,
+.album-screen.leaving .album-cover-card{
+  animation:realPageTurnOut .42s cubic-bezier(.55,.05,.75,.25) both;
+  transform-origin:right center;backface-visibility:hidden;
+}
+@keyframes realPageTurnIn{
+  0%{opacity:.45;transform:perspective(2200px) rotateY(-72deg) translateX(5%);filter:brightness(.68) drop-shadow(0 12px 8px #28130f88)}
+  38%{opacity:1;filter:brightness(.84) drop-shadow(12px 12px 12px #28130f66)}
+  72%{transform:perspective(2200px) rotateY(8deg) translateX(-.5%);filter:brightness(1.04) drop-shadow(0 12px 10px #28130f33)}
+  100%{opacity:1;transform:perspective(2200px) rotateY(0) translateX(0);filter:brightness(1) drop-shadow(0 18px 25px #4a2d2544)}
+}
+@keyframes realPageTurnOut{
+  0%{opacity:1;transform:perspective(2200px) rotateY(0);filter:brightness(1)}
+  100%{opacity:0;transform:perspective(2200px) rotateY(58deg) translateX(-3%);filter:brightness(.55)}
+}
+.chapter-book{animation:chapterLeafIn 1s cubic-bezier(.2,.7,.18,1) both}
+@keyframes chapterLeafIn{
+  0%{opacity:.35;transform:perspective(2200px) rotateY(-48deg) translateX(28px);filter:brightness(.72) drop-shadow(16px 12px 12px #321b1a88)}
+  70%{opacity:1;transform:perspective(2200px) rotateY(5deg);filter:brightness(1.04) drop-shadow(0 15px 18px #321b1a55)}
+  100%{opacity:1;transform:perspective(2200px) rotateY(0);filter:brightness(1) drop-shadow(0 16px 22px #4a2d2540)}
+}
+@media(max-width:650px){
+  .album-toolbar{background:linear-gradient(105deg,rgba(42,9,17,.3),transparent 45%),repeating-linear-gradient(2deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px),linear-gradient(180deg,#7b2937,#4b1420)}
+  .book-spread,.chapter-book,.wrapped-book-spread{padding:7px}
+  .album-screen.active.flip-enter .book-spread,.album-screen.active.flip-enter .album-cover-card{animation-duration:.82s}
+}
+@media(prefers-reduced-motion:reduce){
+  .album-screen.active.flip-enter .book-spread,.album-screen.active.flip-enter .album-cover-card,
+  .album-screen.leaving .book-spread,.album-screen.leaving .album-cover-card,.chapter-book{animation:none!important}
+}
+
+.chapter-book.turn-forward{animation:chapterTurnForward .36s ease-in both}
+.chapter-book.turn-backward{animation:chapterTurnBackward .36s ease-in both}
+@keyframes chapterTurnForward{to{opacity:.15;transform:perspective(2200px) rotateY(-58deg) translateX(-3%);filter:brightness(.55)}}
+@keyframes chapterTurnBackward{to{opacity:.15;transform:perspective(2200px) rotateY(58deg) translateX(3%);filter:brightness(.55)}}
