@@ -89,3 +89,4 @@ $("#memory-form").addEventListener("submit",async e=>{
 });
 supabase?.auth.onAuthStateChange((_event,session)=>{if(!session&&currentUser){currentUser=null;dashboard.hidden=true;loginPanel.hidden=false;}});
 refreshSession();
+alert("ADMIN.JS SE ESTÁ EJECUTANDO");
