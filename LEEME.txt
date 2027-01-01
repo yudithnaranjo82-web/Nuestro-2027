@@ -1,26 +1,25 @@
-NUESTRO 2027 — ACTUALIZACIÓN VISUAL VINO Y SCRAPBOOK
+REDISEÑO ÁLBUM NAVEGABLE — NUESTRO 2027
 
-Este paquete actualiza únicamente estos cinco archivos:
-- index.html (raíz)
-- mes.html (raíz)
-- css/scrapbook.css
-- js/app.js
-- js/month.js
+Este paquete reemplaza la interfaz pública para que se comporte como un álbum físico: portada, índice, galería y música son secciones independientes. Se navega con botones, no bajando por una página larga. Al cambiar de sección y al abrir un capítulo aparece una animación de giro de página. En móvil también se conserva el gesto de deslizar entre capítulos.
 
-CAMBIOS
-- Barra superior rojo vino con texto crema de alto contraste.
-- Fondo con capas de textura cálida.
-- Papel envejecido con grano, bordes, sombras y profundidad.
-- Polaroids, tarjetas y páginas con acabado de papel.
-- Transiciones 3D de apertura/cambio de sección y animación al cambiar de capítulo.
-- Deslizamiento táctil entre capítulos en móvil.
+ARCHIVOS QUE DEBES SUBIR A GITHUB (SUSTITUYENDO LOS EXISTENTES):
+1. index.html                       -> raíz del repositorio
+2. mes.html                         -> raíz del repositorio
+3. css/scrapbook.css                -> carpeta css
+4. js/app.js                        -> carpeta js
+5. js/month.js                      -> carpeta js
 
-INSTALACIÓN
-Reemplaza los cinco archivos en sus ubicaciones exactas del repositorio GitHub.
-NO reemplaces: js/config.js, js/storage.js, js/admin.js, admin.html, css/admin.css ni supabase-schema.sql.
+NO CAMBIES: js/config.js, js/storage.js, js/admin.js, admin.html, admin.css ni supabase-schema.sql. No hay que tocar Supabase ni volver a ejecutar SQL.
 
-FOTOGRAFÍAS
-La portada utiliza el recuerdo con imagen más reciente que ya esté guardado. Las páginas mensuales muestran las fotos que tengan fecha de ese mes. Las imágenes deben ser reales y subidas por el usuario desde el panel privado; este paquete no inventa fotos ni recuerdos.
+FOTOGRAFÍAS:
+- La portada muestra la fotografía más reciente que ya tenga imagen en los recuerdos guardados. Si todavía no hay fotos, deja un marco vacío; no se inventa ninguna imagen.
+- Las fotos de la galería y de cada capítulo proceden de las entradas reales guardadas desde admin.html.
+- Para que una foto aparezca en el capítulo correcto, guarda la entrada con la fecha de ese mes.
+- El diseño de referencia se usa como inspiración visual, no se utiliza la foto de pareja que aparece en la ilustración como si fuera un recuerdo real.
 
-NOTA
-La animación simula el giro de una hoja con perspectiva 3D, sombras y cambios de luz mediante CSS. El resultado depende del navegador y de la preferencia de movimiento del dispositivo.
+PRUEBA:
+1. Abre GitHub Pages y recarga.
+2. En portada, pulsa «Abrir nuestro libro».
+3. En el índice, abre un mes. Usa las flechas para avanzar y retroceder; en móvil también puedes deslizar horizontalmente.
+4. Prueba Galería y Música desde las pestañas superiores.
+5. Comprueba también admin.html: su código y configuración no se modifican.
