@@ -1,26 +1,29 @@
-NUESTRO 2027 — ACTUALIZACIÓN VISUAL VINO Y SCRAPBOOK
+NUESTRO 2027 — DISEÑO BASADO EN EL GIF DE REFERENCIA
 
-Este paquete actualiza únicamente estos cinco archivos:
-- index.html (raíz)
-- mes.html (raíz)
-- css/scrapbook.css
-- js/app.js
-- js/month.js
+Esta actualización cambia la portada y el índice para acercarlos al álbum del GIF:
+- Portada con la imagen de referencia como arte de cubierta y un espacio superpuesto para la foto real cargada desde Supabase.
+- Índice de dos páginas en ordenador: seis meses en cada página.
+- En móvil: una página ancha con los doce meses en una cuadrícula 3 x 4.
+- Galería y música mantienen la composición de doble página en ordenador y una página amplia en móvil.
+- Transición de hoja individual para navegar entre secciones. En las páginas mensuales se mantiene el giro individual de la hoja.
+- Se conservan las consultas a Supabase y el funcionamiento del panel privado.
 
-CAMBIOS
-- Barra superior rojo vino con texto crema de alto contraste.
-- Fondo con capas de textura cálida.
-- Papel envejecido con grano, bordes, sombras y profundidad.
-- Polaroids, tarjetas y páginas con acabado de papel.
-- Transiciones 3D de apertura/cambio de sección y animación al cambiar de capítulo.
-- Deslizamiento táctil entre capítulos en móvil.
+ARCHIVOS QUE DEBES ACTUALIZAR:
+1. index.html (raíz del repositorio)
+2. mes.html (raíz del repositorio)
+3. css/scrapbook.css (reemplazar)
+4. js/app.js (reemplazar)
+5. js/month.js (reemplazar)
+6. assets/cover-reference.webp (añadir a la carpeta assets)
 
-INSTALACIÓN
-Reemplaza los cinco archivos en sus ubicaciones exactas del repositorio GitHub.
-NO reemplaces: js/config.js, js/storage.js, js/admin.js, admin.html, css/admin.css ni supabase-schema.sql.
+NO reemplaces ni borres:
+- js/config.js
+- js/storage.js
+- js/admin.js
+- admin.html
+- css/admin.css
+- supabase-schema.sql
 
-FOTOGRAFÍAS
-La portada utiliza el recuerdo con imagen más reciente que ya esté guardado. Las páginas mensuales muestran las fotos que tengan fecha de ese mes. Las imágenes deben ser reales y subidas por el usuario desde el panel privado; este paquete no inventa fotos ni recuerdos.
+La imagen de referencia se usa como diseño de portada. El espacio de la fotografía queda cubierto por la foto real más reciente guardada en el panel; si aún no hay fotos, se muestra un marcador vacío. No se usa la pareja dibujada en la referencia como recuerdo real.
 
-NOTA
-La animación simula el giro de una hoja con perspectiva 3D, sombras y cambios de luz mediante CSS. El resultado depende del navegador y de la preferencia de movimiento del dispositivo.
+Antes de instalar, conserva una copia de los archivos actuales. La sintaxis de JavaScript fue comprobada; la apariencia final todavía debe revisarse en GitHub Pages en el teléfono y ordenador.
