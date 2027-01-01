@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171322">
+<title>Panel privado — Nuestro 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/main.css"><link rel="stylesheet" href="./css/admin.css"><script type="module" src="./js/admin.js"></script>
+</head>
+<body class="admin-page">
+<header class="site-header"><a class="brand" href="./index.html">N<span>♥</span>27</a><span class="admin-header-label">ESPACIO PRIVADO</span><a class="admin-link" href="./index.html">Ver página pública ↗</a></header>
+<main class="admin-shell">
+  <section id="login-panel" class="login-panel">
+    <p class="eyebrow">SOLO PARA ADMINISTRACIÓN</p><h1>Tu espacio<br><em>de recuerdos.</em></h1>
+    <p class="muted">Inicia sesión con la cuenta autorizada de Supabase para mantener Nuestro 2027.</p>
+    <form id="login-form" class="stack-form">
+      <label>Correo electrónico<input id="login-email" type="email" autocomplete="username" required></label>
+      <label>Contraseña<input id="login-password" type="password" autocomplete="current-password" required minlength="6"></label>
+      <button class="primary-button full-button" type="submit">Iniciar sesión</button>
+      <p id="login-message" class="form-message" role="status"></p>
+    </form>
+  </section>
+  <section id="dashboard" hidden>
+    <div class="admin-title-row"><div><p class="eyebrow">PANEL DE CONTROL</p><h1>Los recuerdos.</h1><p id="signed-in-as" class="muted"></p></div><button id="logout-button" class="quiet-button">Cerrar sesión</button></div>
+    <div class="admin-stats" id="admin-stats"></div>
+    <section class="editor-card">
+      <div class="editor-heading"><div><p class="eyebrow">ARCHIVO PERSONAL</p><h2 id="form-heading">Agregar un recuerdo</h2></div><button id="reset-form" class="quiet-button" type="button">Limpiar</button></div>
+      <form id="memory-form" class="memory-form">
+        <input id="memory-id" type="hidden">
+        <label>Fecha<input id="memory-date" type="date" min="2027-01-01" max="2027-12-31" required></label>
+        <label>Tipo de entrada<select id="memory-type" required><option value="memory">Recuerdo o anécdota</option><option value="together">Día que nos vimos</option><option value="plan">Plan o actividad</option><option value="photo">Fotografía</option></select></label>
+        <label class="wide-field">Título<input id="memory-title" maxlength="120" required placeholder="Un título para este momento"></label>
+        <label class="wide-field">Descripción<textarea id="memory-description" rows="4" maxlength="3000" placeholder="Cuenta un poco de este recuerdo…"></textarea></label>
+        <label class="wide-field">Lugar (opcional)<input id="memory-location" maxlength="180" placeholder="¿Dónde fue?"></label>
+        <label class="wide-field">Fotografía (opcional)<input id="memory-image" type="file" accept="image/jpeg,image/png,image/webp,image/avif"><small class="field-hint">JPG, PNG, WebP o AVIF. Se optimiza en el navegador antes de subirla. Máximo 12 MB de origen.</small></label>
+        <div id="current-image" class="current-image wide-field" hidden></div>
+        <label class="check-label wide-field"><input id="memory-featured" type="checkbox"> Destacar este recuerdo</label>
+        <div class="form-actions wide-field"><button id="save-button" class="primary-button" type="submit">Guardar recuerdo</button><p id="form-message" class="form-message" role="status"></p></div>
+      </form>
+    </section>
+    <section class="entries-section">
+      <div class="editor-heading"><div><p class="eyebrow">CONTENIDO GUARDADO</p><h2>Todas las entradas</h2></div><label class="filter-label">Filtrar por mes<select id="month-filter"><option value="all">Todos los meses</option></select></label></div>
+      <div id="entries-list" class="entries-list"><p class="muted">Cargando entradas…</p></div>
+    </section>
+  </section>
+</main>
+</body></html>
