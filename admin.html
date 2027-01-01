@@ -9,6 +9,11 @@
   <script>
 alert("EL HTML ESTÁ FUNCIONANDO");
   </script>
+  <script type="module">
+  import("./js/admin.js")
+    .then(() => alert("ADMIN.JS CARGADO CORRECTAMENTE"))
+    .catch(error => alert("ERROR AL CARGAR ADMIN.JS: " + error.message));
+  </script>
 </head>
 <body class="admin-page">
 <header class="site-header"><a class="brand" href="./index.html">N<span>♥</span>27</a><span class="admin-header-label">ESPACIO PRIVADO</span><a class="admin-link" href="./index.html">Ver página pública ↗</a></header>
